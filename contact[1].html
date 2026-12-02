@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <!-- viewport tag makes the page mobile friendly -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Chocolified</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Merriweather&family=Press+Start+2P&display=swap" rel="stylesheet">
+  <!-- one external stylesheet linked on every page -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <img src="images/logo.png" alt="Chocolified logo: a maroon cookie with chocolate chips on a navy background">
+    <h1>Chocolified</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About Us</a>
+      <a href="services.html">Menu</a>
+      <a href="contact.html" class="active">Contact</a>
+    </nav>
+  </header>
+  <main>
+    <section>
+      <h2>Get in touch</h2>
+      <p>Email: hello@chocolified-example.com<br>
+      Phone: +92 300 0000000<br>
+      Address: 12 Sweet Street, Lahore, Pakistan</p>
+      <p>(Fictional details for a class project.)</p>
+    </section>
+    <section>
+      <h2>Send us a message</h2>
+      <!-- demo form only: no data is collected -->
+      <form onsubmit="alert(&#39;Thanks! This is a demo form, nothing was sent.&#39;); return false;">
+        <label for="name">Name</label>
+        <input type="text" id="name" required>
+        <label for="email">Email</label>
+        <input type="email" id="email" required>
+        <label for="msg">Message</label>
+        <textarea id="msg" rows="4" required></textarea>
+        <p><button type="submit">Send message</button></p>
+      </form>
+    </section>
+  </main>
+  <footer>
+    <p>&copy; 2026 Chocolified. All rights reserved. | A fictional business for a CS 100 project.</p>
+  </footer>
+</body>
+</html>
